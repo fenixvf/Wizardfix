@@ -86,6 +86,9 @@ export default {
         sans: ["var(--font-sans)"],
         serif: ["var(--font-serif)"],
         mono: ["var(--font-mono)"],
+        display: ["MedievalSharp", "cursive"],
+        body: ["DM Sans", "sans-serif"],
+        runic: ["Noto Sans Runic", "sans-serif"],
       },
       keyframes: {
         "accordion-down": {
